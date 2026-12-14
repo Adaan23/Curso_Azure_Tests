@@ -1,0 +1,6 @@
+text
+.git
+node_modules
+*.md
+Dockerfile
+.dockerignore
