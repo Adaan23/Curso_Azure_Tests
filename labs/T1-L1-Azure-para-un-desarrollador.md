@@ -291,9 +291,7 @@ El script descarga las credenciales del clúster y las prepara para tu sesión d
 3. **Region:** Sweden Central (el valor de `$LOC`). **Tier:** Standard. **Options:** No SLA (free, non-production), que corresponde al plano de control gratuito del clúster del curso.
 
    ![Region, Tier y Options](img/L1-p15-calculadora-tier.png)
-4. En **INSTANCE
-**, escribe solo `D2s v5` y elige la opción `D2s v5: 2 vCPUs, 8 GB RAM...`.
-
+4. En **INSTANCE**, escribe solo `D2s v5` y elige la opción `D2s v5: 2 vCPUs, 8 GB RAM...`.
 5. En el campo del número de máquinas (nodos), que está aparte, pon `3`.
 
    ![Instancia D2s v5 y número de nodos](img/L1-p15-calculadora-nodos.png)
